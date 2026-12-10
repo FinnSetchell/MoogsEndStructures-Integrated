@@ -39,6 +39,6 @@ artifacts:
       - { modrinth: HXF82T3G, type: required }          # Biomes O' Plenty
 targets:
   - branch: 1.21-datapack
-    mc: { start: "1.20", end: "26.3" }
+    mc: { start: "1.20", end: "26.4" }
     java: 21
     displaySuffix: "[UNIVERSAL]"

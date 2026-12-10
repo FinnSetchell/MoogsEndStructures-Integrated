@@ -11,7 +11,7 @@
                     "1.20-1.20.4": "mes:1_20_0/bop/mega_ship/mega_ship_deepslate_2",
                     "1.20.5-1.20.6": "mes:1_20_5/bop/mega_ship/mega_ship_deepslate_2",
                     "1.21-1.21.4": "mes:1_21_0/bop/mega_ship/mega_ship_deepslate_2",
-                    "1.21.5-26.3": "mes:1_21_5/bop/mega_ship/mega_ship_deepslate_2"
+                    "1.21.5-26.4": "mes:1_21_5/bop/mega_ship/mega_ship_deepslate_2"
                 },
                 "processors": "minecraft:empty",
                 "projection": "rigid"
@@ -26,7 +26,7 @@
                     "1.20-1.20.4": "mes:1_20_0/mega_ship_deepslate_2",
                     "1.20.5-1.20.6": "mes:1_20_5/mega_ship_deepslate_2",
                     "1.21-1.21.4": "mes:1_21_0/mega_ship/mega_ship_deepslate_2",
-                    "1.21.5-26.3": "mes:1_21_5/mega_ship/mega_ship_deepslate_2"
+                    "1.21.5-26.4": "mes:1_21_5/mega_ship/mega_ship_deepslate_2"
                 },
                 "processors": "minecraft:empty",
                 "projection": "rigid"

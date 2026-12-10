@@ -1,5 +1,10 @@
 # Changelog
 
+## [4.7.1] - 2026-12-10
+
+### Added
+- Now works on Minecraft 26.4, ready for when Biomes O' Plenty updates
+
 ## [4.7.0] - 2026-09-30
 
 ### Added
